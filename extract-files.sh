@@ -14,7 +14,7 @@ fi
 
 set -e
 
-export DEVICE=merlinx
+export DEVICE=merlin
 export DEVICE_COMMON=mt6768-common
 export VENDOR=xiaomi
 

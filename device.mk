@@ -16,7 +16,7 @@ TARGET_SCREEN_WIDTH := 1080
 TARGET_SCREEN_HEIGHT := 2340
 
 # Firmware
-RECOVERY_TS_FW_PATH := vendor/xiaomi/merlinx/proprietary/vendor/firmware
+RECOVERY_TS_FW_PATH := vendor/xiaomi/merlin/proprietary/vendor/firmware
 
 PRODUCT_COPY_FILES += \
     $(RECOVERY_TS_FW_PATH)/novatek_ts_g6_fw.bin:recovery/root/vendor/firmware/novatek_ts_g6_fw.bin \
@@ -70,4 +70,4 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/build_ss_vendor.prop:$(TARGET_COPY_OUT_VENDOR)/build_ss_vendor.prop
 
 # Inherit the proprietary files
-$(call inherit-product, vendor/xiaomi/merlinx/merlinx-vendor.mk)
+$(call inherit-product, vendor/xiaomi/merlin/merlin-vendor.mk)

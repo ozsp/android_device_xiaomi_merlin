@@ -8,7 +8,7 @@
 #
 ```
 
-The Xiaomi Redmi Note 9 (codenamed _"merlinx"_) is an entry-level smartphone from Xiaomi announced in April 2020.
+The Xiaomi Redmi Note 9 (codenamed _"merlin"_) is an entry-level smartphone from Xiaomi announced in April 2020.
 
 ## Device Specifications
 
